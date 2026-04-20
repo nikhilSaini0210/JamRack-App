@@ -1,0 +1,257 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "57EB464A",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "100",
+      "familyShareable" : false,
+      "internalID" : "3DA36A02",
+      "localizations" : [
+        {
+          "description" : "",
+          "displayName" : "",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "my_royal_ticket",
+      "referenceName" : "Royal Ticket",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "4",
+      "familyShareable" : false,
+      "internalID" : "A1C09F4F",
+      "localizations" : [
+        {
+          "description" : "",
+          "displayName" : "",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "my_vip_ticket",
+      "referenceName" : "Vip Ticket",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "2",
+      "familyShareable" : false,
+      "internalID" : "534D60E3",
+      "localizations" : [
+        {
+          "description" : "",
+          "displayName" : "",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "my_basic_ticket",
+      "referenceName" : "Baisc Ticket",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "100",
+      "familyShareable" : false,
+      "internalID" : "295B53CC",
+      "localizations" : [
+        {
+          "description" : "THis is the royal ticket",
+          "displayName" : "Royal Ticket",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "Royal_1",
+      "referenceName" : "Royal TIcket x1",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "4",
+      "familyShareable" : false,
+      "internalID" : "BC315186",
+      "localizations" : [
+        {
+          "description" : "THis is the vip ticket",
+          "displayName" : "Vip Ticket",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "Vip_1",
+      "referenceName" : "Vip TIcket x1",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "2",
+      "familyShareable" : false,
+      "internalID" : "8992B16E",
+      "localizations" : [
+        {
+          "description" : "THis is the basic ticket",
+          "displayName" : "Basic Ticket",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "Basic_1",
+      "referenceName" : "Baisc TIcket x1",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "500",
+      "familyShareable" : false,
+      "internalID" : "599745C4",
+      "localizations" : [
+        {
+          "description" : "THis is the royal ticket",
+          "displayName" : "Royal Ticket",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "Royal_5",
+      "referenceName" : "Royal TIcket x5",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "1000",
+      "familyShareable" : false,
+      "internalID" : "D844C679",
+      "localizations" : [
+        {
+          "description" : "THis is the royal ticket",
+          "displayName" : "Royal Ticket",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "Royal_10",
+      "referenceName" : "Royal TIcket x10",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "20",
+      "familyShareable" : false,
+      "internalID" : "4BB23FA8",
+      "localizations" : [
+        {
+          "description" : "THis is the vip ticket",
+          "displayName" : "Vip Ticket",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "Vip_5",
+      "referenceName" : "Vip TIcket x5",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "40",
+      "familyShareable" : false,
+      "internalID" : "C33C7014",
+      "localizations" : [
+        {
+          "description" : "THis is the vip ticket",
+          "displayName" : "Vip Ticket",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "Vip_10",
+      "referenceName" : "Vip TIcket x10",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "10",
+      "familyShareable" : false,
+      "internalID" : "872DBC21",
+      "localizations" : [
+        {
+          "description" : "THis is the basic ticket",
+          "displayName" : "Basic Ticket",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "Basic_5",
+      "referenceName" : "Baisc TIcket x5",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "20",
+      "familyShareable" : false,
+      "internalID" : "5EA5B606",
+      "localizations" : [
+        {
+          "description" : "THis is the basic ticket",
+          "displayName" : "Basic Ticket",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "Basic_10",
+      "referenceName" : "Baisc TIcket x10",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
